@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tarefas</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Lista de tarefas</h1>
+        <p class="dica">Clique em uma tarefa para marcar como feita.</p>
+
+        <form id="form-tarefa" class="formulario">
+            <label for="nome-tarefa" class="oculto">Nome da tarefa</label>
+            <input type="text" id="nome-tarefa" placeholder="Ex.: Estudar jQuery" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+
+        <ul id="lista-tarefas" class="lista"></ul>
+        <p id="lista-vazia" class="vazio">Nenhuma tarefa ainda. Que tal cadastrar a primeira?</p>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./main.js"></script>
+</body>
+</html>

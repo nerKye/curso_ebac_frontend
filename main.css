@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F1EC;
+    color: #1E1E1E;
+}
+
+.container {
+    max-width: 520px;
+    margin: 56px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.dica {
+    margin: 4px 0 24px;
+    color: #6E6259;
+}
+
+/* Esconde a label visualmente, mas leitores de tela continuam lendo */
+.oculto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.formulario {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1px solid #D9CFC2;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 2px solid #005C4D;
+    border-color: #005C4D;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #005C4D;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004A3E;
+}
+
+.lista {
+    margin-top: 24px;
+    list-style: none;
+}
+
+.lista li {
+    margin-bottom: 8px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.lista li:hover {
+    background-color: #FAF7F2;
+}
+
+/* Efeito pedido no exercício: linha em cima do texto */
+.lista li.concluida {
+    color: #9A8F86;
+    text-decoration: line-through;
+}
+
+.vazio {
+    margin-top: 24px;
+    color: #6E6259;
+    text-align: center;
+}
