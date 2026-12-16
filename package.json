@@ -1,0 +1,11 @@
+{
+  "name": "boas-praticas-css",
+  "version": "1.0.0",
+  "description": "Exercício de boas práticas de CSS (BEM) do curso Full Stack Designer da EBAC",
+  "scripts": {
+    "build": "sass scss/main.scss main.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}
