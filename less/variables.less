@@ -1,0 +1,30 @@
+// ===== Variáveis =====
+@fonte-principal: 'Roboto', sans-serif;
+@largura-perfil: 420px;
+@espaco: 16px;
+@raio: 12px;
+@transicao: 0.2s ease-out;
+
+// ===== Mapas =====
+// Cores gerais da página: acesso com @cores[nome]
+@cores: {
+    fundo: #1e272e;
+    superficie: #2f3640;
+    texto: #f5f6fa;
+    texto-suave: #b2bec3;
+    destaque: #44bd32;
+}
+
+// Cor de cada rede social no hover dos botões
+@redes: {
+    github: #6e5494;
+    linkedin: #0a66c2;
+    instagram: #e1306c;
+    mail: #44bd32;
+}
+
+// ===== Escaping =====
+// Media queries guardadas como texto puro, sem o LESS tentar calcular nada
+@mobile: ~"screen and (max-width: 480px)";
+// calc() precisa de escaping para o LESS não resolver a conta na compilação
+@largura-fluida: ~"calc(100% - @{espaco} * 2)";

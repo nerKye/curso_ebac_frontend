@@ -1,0 +1,11 @@
+{
+  "name": "exercicio-less",
+  "version": "1.0.0",
+  "description": "Exercício de LESS do curso Full Stack Designer da EBAC",
+  "scripts": {
+    "build": "lessc less/main.less css/main.css"
+  },
+  "devDependencies": {
+    "less": "^4.2.0"
+  }
+}

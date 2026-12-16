@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: @espaco * 3 0;
+    background-color: @cores[fundo];
+    color: @cores[texto];
+    font-family: @fonte-principal;
+}
+
+ul {
+    list-style: none;
+}
+
+.rodape {
+    margin-top: @espaco * 2;
+    color: @cores[texto-suave];
+    font-size: 12px;
+}

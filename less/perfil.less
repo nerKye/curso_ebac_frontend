@@ -1,0 +1,46 @@
+.perfil {
+    width: @largura-fluida;
+    max-width: @largura-perfil;
+    padding: @espaco * 2;
+    border-radius: @raio * 2;
+    background-color: @cores[superficie];
+    text-align: center;
+
+    &__avatar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 96px;
+        height: 96px;
+        margin: 0 auto @espaco;
+        border-radius: 50%;
+        border: 3px solid @cores[destaque];
+        background-color: @cores[fundo];
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    &__nome {
+        font-size: 28px;
+    }
+
+    &__cargo {
+        margin-top: 4px;
+        color: @cores[destaque];
+        font-weight: 700;
+    }
+
+    &__bio {
+        margin: @espaco 0 @espaco * 1.5;
+        color: @cores[texto-suave];
+        line-height: 1.5;
+    }
+
+    @media @{mobile} {
+        padding: @espaco * 1.5;
+
+        &__nome {
+            font-size: 24px;
+        }
+    }
+}

@@ -1,0 +1,37 @@
+.links {
+    display: grid;
+    gap: @espaco * 0.75;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: @espaco * 0.75;
+    padding: 14px @espaco;
+    border: 1px solid fade(@cores[texto], 20%);
+    border-radius: @raio;
+    color: @cores[texto];
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color @transicao, border-color @transicao, transform @transicao;
+
+    &:hover,
+    &:focus-visible {
+        transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+        outline: 2px solid @cores[destaque];
+        outline-offset: 2px;
+    }
+}
+
+// Percorre o mapa @redes e cria o hover de cada botão com a cor da rede
+each(@redes, {
+    .link--@{key}:hover,
+    .link--@{key}:focus-visible {
+        background-color: @value;
+        border-color: @value;
+    }
+});
