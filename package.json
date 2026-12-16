@@ -1,0 +1,17 @@
+{
+  "name": "exercicio-gulp",
+  "version": "1.0.0",
+  "description": "Exercício de Gulp do curso Full Stack Designer da EBAC",
+  "type": "module",
+  "scripts": {
+    "build": "gulp",
+    "watch": "gulp watch"
+  },
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-imagemin": "^9.2.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-uglify": "^3.0.2",
+    "sass": "^1.109.0"
+  }
+}

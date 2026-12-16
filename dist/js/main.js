@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){var e=document.querySelectorAll(".galeria img");let n=document.getElementById("legenda");e.forEach(function(t){t.addEventListener("click",function(){var e=t.getAttribute("alt");n.textContent="Você selecionou: "+e})})});
