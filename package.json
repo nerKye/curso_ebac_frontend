@@ -1,0 +1,12 @@
+{
+  "name": "exercicio-sass",
+  "version": "1.0.0",
+  "description": "Exercício de SASS do curso Full Stack Designer da EBAC",
+  "scripts": {
+    "build": "sass src/styles/main.scss styles.css --no-source-map",
+    "watch": "sass --watch src/styles/main.scss styles.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}

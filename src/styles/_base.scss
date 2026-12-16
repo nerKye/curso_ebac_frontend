@@ -1,0 +1,27 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: $fonte-principal;
+}
+
+body {
+    background-color: $cor-fundo;
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    max-width: $largura-container;
+    width: 100%;
+    margin: 0 auto;
+
+    @include ate(tablet) {
+        max-width: 80%;
+    }
+}

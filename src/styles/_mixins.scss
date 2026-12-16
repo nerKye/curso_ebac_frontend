@@ -1,0 +1,17 @@
+@use 'variables' as *;
+
+// Aplica os estilos abaixo da largura informada
+// Uso: @include ate(tablet) { ... }
+@mixin ate($tamanho) {
+    @if $tamanho == tablet {
+        @media screen and (max-width: $breakpoint-tablet) {
+            @content;
+        }
+    } @else if $tamanho == mobile {
+        @media screen and (max-width: $breakpoint-mobile) {
+            @content;
+        }
+    } @else {
+        @error "Use tablet ou mobile no mixin ate().";
+    }
+}
