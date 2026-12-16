@@ -1,0 +1,9 @@
+{
+  "name": "exercicio-es6",
+  "version": "1.0.0",
+  "description": "Exercício de ES6 do curso Full Stack Designer da EBAC",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
