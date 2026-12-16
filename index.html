@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merccado - Seu amigo na hora da compra</title>
+    <meta name="description" content="Compare preços nos mercados e feiras do seu bairro, monte a lista e saiba quanto vai gastar antes de sair de casa.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <a href="#" class="logo" title="Voltar ao início">merccado</a>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#about" title="Ir para a seção sobre o app">Sobre o app</a></li>
+                    <li><a href="#how" title="Ir para a seção como funciona">Como funciona</a></li>
+                    <li><a href="#offers" title="Ir para a seção de ofertas">Ofertas</a></li>
+                    <li><a href="#contact" title="Ir para a seção de contato" class="menu__destaque">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img class="hero__imagem" src="./images/hero-laranjas.jpg" alt="Caixote cheio de laranjas com folhas em uma feira">
+            <div class="container hero__conteudo">
+                <p class="sobretitulo">Novo · grátis para Android e iPhone</p>
+                <h1 class="hero__titulo">A feira inteira cabe no seu bolso.</h1>
+                <p class="hero__texto">
+                    Compare o preço do tomate nos mercados do bairro, monte a lista
+                    e saia de casa sabendo quanto vai gastar.
+                </p>
+                <a href="#contact" class="botao botao--amarelo">Quero baixar o app</a>
+            </div>
+        </section>
+
+        <section id="about" class="secao">
+            <div class="container sobre">
+                <div>
+                    <p class="sobretitulo">Por que o Merccado</p>
+                    <h2 class="titulo">Feira, mercado e sacolão numa lista só.</h2>
+                    <p class="texto">
+                        O Merccado junta os preços dos mercados, feiras e sacolões perto de você.
+                        Você monta a lista da semana uma vez e o app mostra onde ela sai mais barata,
+                        item por item.
+                    </p>
+                    <ul class="beneficios">
+                        <li class="beneficio beneficio--amarelo">
+                            <h3>Perto de você</h3>
+                            <p>Veja os mercados e feiras do seu bairro, com distância e horário.</p>
+                        </li>
+                        <li class="beneficio beneficio--rosa">
+                            <h3>Preço de verdade</h3>
+                            <p>Os preços são atualizados todo dia pelos mercados parceiros.</p>
+                        </li>
+                        <li class="beneficio beneficio--menta">
+                            <h3>Lista que soma sozinha</h3>
+                            <p>Você risca os itens e o app mostra quanto já gastou.</p>
+                        </li>
+                    </ul>
+                </div>
+                <img class="foto" src="./images/sacola.jpg" alt="Sacola de palha com tomates, milho, folhas e legumes">
+            </div>
+        </section>
+
+        <section id="how" class="secao secao--verde">
+            <div class="container">
+                <p class="sobretitulo sobretitulo--claro">Como funciona</p>
+                <h2 class="titulo titulo--claro">Três passos e a lista tá pronta.</h2>
+                <ol class="passos">
+                    <li class="passo">
+                        <span class="passo__numero">1</span>
+                        <h3>Escolha seu bairro</h3>
+                        <p>O app mostra os mercados e feiras perto de você.</p>
+                    </li>
+                    <li class="passo">
+                        <span class="passo__numero">2</span>
+                        <h3>Monte a lista da semana</h3>
+                        <p>Busque os itens ou repita a lista da semana passada.</p>
+                    </li>
+                    <li class="passo">
+                        <span class="passo__numero">3</span>
+                        <h3>Veja onde sai mais barato</h3>
+                        <p>Comparamos o total em cada mercado, item por item.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="offers" class="secao">
+            <div class="container">
+                <p class="sobretitulo">Hoje no seu bairro</p>
+                <h2 class="titulo">O que tá barato nesta semana.</h2>
+                <ul class="ofertas">
+                    <li class="plaquinha plaquinha--tomate">
+                        <h3>Tomate italiano</h3>
+                        <p class="plaquinha__preco">R$ 4,99 <span>/kg</span></p>
+                        <p class="plaquinha__local">Sacolão do Zé · 450 m</p>
+                    </li>
+                    <li class="plaquinha plaquinha--milho">
+                        <h3>Banana prata</h3>
+                        <p class="plaquinha__preco">R$ 5,49 <span>/kg</span></p>
+                        <p class="plaquinha__local">Sacolão do Zé · 450 m</p>
+                    </li>
+                    <li class="plaquinha plaquinha--menta">
+                        <h3>Alface crespa</h3>
+                        <p class="plaquinha__preco">R$ 2,90 <span>/un</span></p>
+                        <p class="plaquinha__local">Feira da Rua Augusta · 800 m</p>
+                    </li>
+                    <li class="plaquinha plaquinha--laranja">
+                        <h3>Laranja pera</h3>
+                        <p class="plaquinha__preco">R$ 3,79 <span>/kg</span></p>
+                        <p class="plaquinha__local">Mercado Bom Dia · 1,2 km</p>
+                    </li>
+                    <li class="plaquinha plaquinha--kraft">
+                        <h3>Batata</h3>
+                        <p class="plaquinha__preco">R$ 4,29 <span>/kg</span></p>
+                        <p class="plaquinha__local">Sacolão do Zé · 450 m</p>
+                    </li>
+                    <li class="plaquinha plaquinha--rosa">
+                        <h3>Morango</h3>
+                        <p class="plaquinha__preco">R$ 7,90 <span>/cx</span></p>
+                        <p class="plaquinha__local">Feira da Rua Augusta · 800 m</p>
+                    </li>
+                </ul>
+                <p class="observacao">Preços de exemplo. No app, os mercados parceiros atualizam os valores ao longo do dia.</p>
+            </div>
+        </section>
+
+        <section class="secao secao--creme">
+            <div class="container cadu">
+                <img class="foto" src="./images/feirante.jpg" alt="Feirante entregando uma cabeça de alho para um cliente na banca">
+                <div>
+                    <p class="sobretitulo">Fala, Cadu</p>
+                    <h2 class="titulo">O feirante de confiança, agora no bolso.</h2>
+                    <blockquote class="citacao">
+                        “Eu sei o que é fazer a conta antes de ir pro mercado. Por isso o Merccado
+                        mostra o preço de verdade, sem letra miúda, e te avisa quando a feira tá mais barata.”
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="secao">
+            <div class="container contato">
+                <div>
+                    <p class="sobretitulo">Contato</p>
+                    <h2 class="titulo">Fale com o Cadu.</h2>
+                    <p class="texto">
+                        Quer o link do app, tem um mercado e quer ser parceiro, ou só quer mandar uma ideia?
+                        Escreve aqui que a gente responde em até 2 dias úteis.
+                    </p>
+
+                    <form class="formulario" action="#" method="post">
+                        <div class="campo">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Como você se chama?" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+                        </div>
+                        <div class="campo">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="" disabled selected>Escolha um assunto</option>
+                                <option value="app">Quero baixar o app</option>
+                                <option value="parceiro">Quero ser um mercado parceiro</option>
+                                <option value="sugestao">Sugestão ou elogio</option>
+                                <option value="problema">Encontrei um problema</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conta pra gente"></textarea>
+                        </div>
+                        <div class="campo campo--check">
+                            <input type="checkbox" id="novidades" name="novidades">
+                            <label for="novidades">Quero receber as ofertas da semana por e-mail</label>
+                        </div>
+                        <button type="submit" class="botao botao--verde">Enviar mensagem</button>
+                    </form>
+                </div>
+
+                <aside class="contato__lateral">
+                    <img class="foto foto--quadrada" src="./images/feira.jpg" alt="Barracas de feira livre com toldos listrados e caixotes de verduras">
+
+                    <h3 class="contato__subtitulo">Nos acompanhe</h3>
+                    <ul class="redes">
+                        <li><a href="#" title="Merccado no Instagram"><img src="./images/instagram.png" alt="Instagram"></a></li>
+                        <li><a href="#" title="Merccado no Facebook"><img src="./images/facebook.png" alt="Facebook"></a></li>
+                        <li><a href="#" title="Merccado no YouTube"><img src="./images/youtube.png" alt="YouTube" class="redes__youtube"></a></li>
+                    </ul>
+
+                    <h3 class="contato__subtitulo">Venha até nós</h3>
+                    <address class="endereco">
+                        Rua da Feira, 124 · Vila Madalena<br>
+                        São Paulo - SP
+                    </address>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape__conteudo">
+            <p class="logo logo--claro">merccado</p>
+            <p>Seu amigo na hora da compra.</p>
+            <p class="rodape__direitos">© Merccado - Todos os direitos reservados - 2026 · Projeto de estudo do curso Full Stack Designer (EBAC)</p>
+        </div>
+    </footer>
+</body>
+</html>
