@@ -7,14 +7,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <!-- CSS gerado a partir dos arquivos LESS (pasta less) -->
-    <link rel="stylesheet" href="./css/main.css">
+    <!-- CSS gerado pelo Grunt a partir dos arquivos LESS -->
+    <link rel="stylesheet" href="./dist/css/main.min.css">
 </head>
 <body>
     <main class="perfil">
         <div class="perfil__avatar" aria-hidden="true">BN</div>
         <h1 class="perfil__nome">Breno Neves</h1>
         <p class="perfil__cargo">Product Designer</p>
+        <p id="saudacao" class="perfil__saudacao"></p>
         <p class="perfil__bio">
             5 anos desenhando produtos digitais. Hoje estudando front-end no curso
             Full Stack Designer da EBAC.
@@ -49,7 +50,10 @@
     </main>
 
     <footer class="rodape">
-        Exercício de LESS · curso Full Stack Designer (EBAC)
+        Exercício de Grunt · curso Full Stack Designer (EBAC)
     </footer>
+
+    <!-- JavaScript comprimido pelo Grunt -->
+    <script src="./dist/js/main.min.js"></script>
 </body>
 </html>

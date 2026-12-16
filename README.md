@@ -1,19 +1,20 @@
-# Exercício LESS
+# Exercício Grunt
 
-Página de perfil com links (GitHub, LinkedIn, Instagram e e-mail) usando os ícones do material de apoio, com o estilo escrito em LESS.
+Página de perfil (a mesma do exercício de LESS) com um `Gruntfile.js` que automatiza duas tarefas:
 
-## Recursos do LESS usados
+| Tarefa | Plugin | Entrada | Saída |
+|---|---|---|---|
+| `less` | grunt-contrib-less | `src/less/main.less` | `dist/css/main.min.css` (comprimido) |
+| `uglify` | grunt-contrib-uglify | `src/js/main.js` | `dist/js/main.min.js` (de 487 B para 225 B) |
 
-| Recurso | Onde |
-|---|---|
-| **Variáveis** | `less/variables.less`: fonte, espaçamento, raio e transição (`@espaco`, `@raio`…) |
-| **Divisão dos arquivos** | `variables`, `base`, `perfil` e `links`, juntados com `@import` no `less/main.less` |
-| **Escaping** | `~"screen and (max-width: 480px)"` na media query e `~"calc(100% - @{espaco} * 2)"` para o LESS não resolver o `calc` |
-| **Mapas** | `@cores` (cores da página, lidas com `@cores[fundo]`) e `@redes` (cor de cada rede, percorrida com `each()` para gerar o hover de cada botão) |
+Também tem a tarefa `watch`, que recompila sozinha quando um `.less` ou `.js` muda.
 
-## Como compilar
+## Como usar
 
 ```bash
 npm install
-npm run build   # gera css/main.css a partir de less/main.less
+npx grunt         # roda less + uglify
+npx grunt watch   # fica observando as alterações
 ```
+
+O `index.html` usa os arquivos da pasta `dist`. O JavaScript mostra uma saudação de acordo com o horário.

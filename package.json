@@ -1,11 +1,15 @@
 {
-  "name": "exercicio-less",
+  "name": "exercicio-grunt",
   "version": "1.0.0",
-  "description": "Exercício de LESS do curso Full Stack Designer da EBAC",
+  "description": "Exercício de Grunt do curso Full Stack Designer da EBAC",
   "scripts": {
-    "build": "lessc less/main.less css/main.css"
+    "build": "grunt",
+    "watch": "grunt watch"
   },
   "devDependencies": {
-    "less": "^4.2.0"
+    "grunt": "^1.6.3",
+    "grunt-contrib-less": "^3.0.0",
+    "grunt-contrib-uglify": "^5.2.2",
+    "grunt-contrib-watch": "^1.1.0"
   }
 }
