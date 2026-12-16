@@ -1,0 +1,175 @@
+/* ===== Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F4F4;
+    color: #222222;
+    line-height: 1.5;
+}
+
+/* ===== Cabeçalho ===== */
+body > header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 5%;
+    background-color: #111111;
+}
+
+body > header h1 {
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* Cada link do menu leva a cor da sua seção */
+nav a[href="#sports"] { background-color: #1B873F; }
+nav a[href="#economy"] { background-color: #1D4ED8; }
+nav a[href="#entertainment"] { background-color: #C2185B; }
+nav a[href="#technology"] { background-color: #6D28D9; }
+
+/* ===== Seções ===== */
+.secao {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+    padding: 48px 5%;
+    scroll-margin-top: 80px; /* o menu fixo não cobre o título */
+}
+
+.secao h2 {
+    grid-column: 1 / -1; /* o título ocupa a linha inteira */
+    padding-bottom: 8px;
+    border-bottom: 4px solid;
+    font-size: 32px;
+}
+
+/* ===== Notícias (cards) ===== */
+article {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-top: 6px solid;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+article img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+article header,
+article h3,
+article p,
+article a {
+    margin: 0 20px;
+}
+
+article header {
+    margin-top: 16px;
+}
+
+article time {
+    color: #777777;
+    font-size: 13px;
+}
+
+article h3 {
+    margin-top: 4px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    line-height: 1.25;
+}
+
+article p {
+    flex-grow: 1; /* empurra o "Ler mais" para o fim do card */
+    margin-bottom: 16px;
+    color: #555555;
+    font-size: 15px;
+}
+
+article a {
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Cores de cada seção ===== */
+.secao-esportes { background-color: #E8F5E9; }
+.secao-esportes h2,
+.secao-esportes article a { color: #1B873F; }
+.secao-esportes h2,
+.secao-esportes article { border-color: #1B873F; }
+
+.secao-economia { background-color: #E3F2FD; }
+.secao-economia h2,
+.secao-economia article a { color: #1D4ED8; }
+.secao-economia h2,
+.secao-economia article { border-color: #1D4ED8; }
+
+/* Novas seções */
+.secao-entretenimento { background-color: #FCE4EC; }
+.secao-entretenimento h2,
+.secao-entretenimento article a { color: #C2185B; }
+.secao-entretenimento h2,
+.secao-entretenimento article { border-color: #C2185B; }
+
+.secao-tecnologia { background-color: #EDE7F6; }
+.secao-tecnologia h2,
+.secao-tecnologia article a { color: #6D28D9; }
+.secao-tecnologia h2,
+.secao-tecnologia article { border-color: #6D28D9; }
+
+/* ===== Celular ===== */
+@media (max-width: 600px) {
+    body > header {
+        position: static;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .secao h2 {
+        font-size: 26px;
+    }
+}

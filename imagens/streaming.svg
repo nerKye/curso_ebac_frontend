@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" role="img" aria-label="Televisão exibindo o botão de play">
+  <rect width="640" height="426" fill="#F3E5F5"/>
+  <rect x="0" y="330" width="640" height="96" fill="#E1BEE7"/>
+  <rect x="140" y="70" width="360" height="220" rx="16" fill="#212121"/>
+  <rect x="156" y="86" width="328" height="188" rx="8" fill="#880E4F"/>
+  <circle cx="320" cy="180" r="44" fill="#FFFFFF" opacity=".9"/>
+  <path d="M306 156 L346 180 L306 204 Z" fill="#880E4F"/>
+  <rect x="180" y="250" width="280" height="6" rx="3" fill="#FFFFFF" opacity=".3"/>
+  <rect x="180" y="250" width="110" height="6" rx="3" fill="#F48FB1"/>
+  <rect x="290" y="290" width="60" height="30" fill="#424242"/>
+  <rect x="240" y="318" width="160" height="12" rx="6" fill="#424242"/>
+</svg>

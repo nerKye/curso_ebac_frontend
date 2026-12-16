@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" role="img" aria-label="Microfone em um palco iluminado">
+  <rect width="640" height="426" fill="#2A0A1A"/>
+  <path d="M120 0 L40 426 H260 Z" fill="#F06292" opacity=".25"/>
+  <path d="M520 0 L380 426 H600 Z" fill="#F06292" opacity=".25"/>
+  <path d="M320 0 L220 426 H420 Z" fill="#FFFFFF" opacity=".12"/>
+  <rect x="0" y="360" width="640" height="66" fill="#4A1030"/>
+  <g transform="translate(320 140)">
+    <rect x="-34" y="0" width="68" height="110" rx="34" fill="#9E9E9E"/>
+    <path d="M-34 40 H34 M-34 60 H34 M-34 80 H34" stroke="#616161" stroke-width="4"/>
+    <rect x="-12" y="110" width="24" height="40" fill="#424242"/>
+    <rect x="-6" y="150" width="12" height="70" fill="#757575"/>
+    <rect x="-60" y="218" width="120" height="10" rx="5" fill="#757575"/>
+  </g>
+  <g fill="#F48FB1"><circle cx="90" cy="70" r="5"/><circle cx="560" cy="110" r="4"/><circle cx="470" cy="50" r="3"/><circle cx="170" cy="140" r="3"/></g>
+  <path d="M470 180 v60 a16 12 0 1 1 -8 -10 v-40 l40 -10 v50 a16 12 0 1 1 -8 -10 v-36 z" fill="#F48FB1"/>
+</svg>

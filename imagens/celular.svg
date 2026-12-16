@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" role="img" aria-label="Smartphone novo em destaque">
+  <rect width="640" height="426" fill="#EDE7F6"/>
+  <circle cx="320" cy="213" r="170" fill="#D1C4E9"/>
+  <g transform="rotate(-10 320 213)">
+    <rect x="235" y="50" width="170" height="326" rx="28" fill="#1E1B2E"/>
+    <rect x="247" y="62" width="146" height="302" rx="20" fill="#6D28D9"/>
+    <rect x="295" y="72" width="50" height="10" rx="5" fill="#1E1B2E"/>
+    <g fill="#FFFFFF" opacity=".85">
+      <rect x="265" y="110" width="30" height="30" rx="8"/><rect x="305" y="110" width="30" height="30" rx="8"/><rect x="345" y="110" width="30" height="30" rx="8"/>
+      <rect x="265" y="152" width="30" height="30" rx="8"/><rect x="305" y="152" width="30" height="30" rx="8"/><rect x="345" y="152" width="30" height="30" rx="8"/>
+    </g>
+    <rect x="265" y="300" width="110" height="40" rx="12" fill="#FFFFFF" opacity=".25"/>
+  </g>
+  <g fill="#7C3AED"><path d="M120 120 l8 -20 8 20 20 8 -20 8 -8 20 -8 -20 -20 -8z"/><path d="M510 300 l6 -14 6 14 14 6 -14 6 -6 14 -6 -14 -14 -6z"/></g>
+</svg>

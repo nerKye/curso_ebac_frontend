@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" role="img" aria-label="Claquete de cinema e balde de pipoca">
+  <rect width="640" height="426" fill="#FCE4EC"/>
+  <circle cx="520" cy="80" r="120" fill="#F8BBD0"/>
+  <g transform="translate(120 150)">
+    <rect x="0" y="60" width="260" height="170" rx="10" fill="#212121"/>
+    <g transform="rotate(-12 0 60)">
+      <rect x="0" y="10" width="260" height="50" rx="6" fill="#212121"/>
+      <path d="M30 10 L60 60 H90 L60 10Z M110 10 L140 60 H170 L140 10Z M190 10 L220 60 H250 L220 10Z" fill="#FFFFFF"/>
+    </g>
+    <path d="M20 90 H240" stroke="#FFFFFF" stroke-width="4" opacity=".5"/>
+    <path d="M20 130 H160" stroke="#FFFFFF" stroke-width="4" opacity=".5"/>
+    <path d="M20 170 H200" stroke="#FFFFFF" stroke-width="4" opacity=".5"/>
+  </g>
+  <g transform="translate(410 170)">
+    <circle cx="20" cy="20" r="24" fill="#FFF8E1"/><circle cx="55" cy="8" r="26" fill="#FFFDE7"/><circle cx="92" cy="22" r="24" fill="#FFF8E1"/><circle cx="40" cy="38" r="22" fill="#FFFDE7"/><circle cx="76" cy="38" r="22" fill="#FFF8E1"/>
+    <path d="M-4 40 H116 L100 210 H12 Z" fill="#FFFFFF"/>
+    <path d="M10 40 H30 L32 210 H20Z M50 40 H70 L68 210 H54Z M90 40 H108 L94 210 H86Z" fill="#C2185B"/>
+  </g>
+</svg>

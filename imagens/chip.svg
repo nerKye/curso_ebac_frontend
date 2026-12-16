@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" role="img" aria-label="Chip de processador com circuitos">
+  <rect width="640" height="426" fill="#130B2B"/>
+  <g stroke="#7C3AED" stroke-width="4" fill="none" opacity=".7">
+    <path d="M0 80 H160 L200 120 H240"/><path d="M0 330 H140 L190 280 H240"/><path d="M640 100 H480 L440 140 H400"/><path d="M640 320 H500 L460 280 H400"/>
+    <path d="M280 0 V90 M360 0 V90 M280 426 V336 M360 426 V336"/>
+  </g>
+  <g fill="#A78BFA"><circle cx="160" cy="80" r="7"/><circle cx="140" cy="330" r="7"/><circle cx="480" cy="100" r="7"/><circle cx="500" cy="320" r="7"/></g>
+  <rect x="220" y="103" width="200" height="220" rx="18" fill="#2E1065"/>
+  <g fill="#A78BFA">
+    <rect x="200" y="130" width="20" height="10" rx="3"/><rect x="200" y="170" width="20" height="10" rx="3"/><rect x="200" y="210" width="20" height="10" rx="3"/><rect x="200" y="250" width="20" height="10" rx="3"/><rect x="200" y="290" width="20" height="10" rx="3"/>
+    <rect x="420" y="130" width="20" height="10" rx="3"/><rect x="420" y="170" width="20" height="10" rx="3"/><rect x="420" y="210" width="20" height="10" rx="3"/><rect x="420" y="250" width="20" height="10" rx="3"/><rect x="420" y="290" width="20" height="10" rx="3"/>
+  </g>
+  <rect x="260" y="143" width="120" height="140" rx="10" fill="#6D28D9"/>
+  <text x="320" y="226" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="middle">IA</text>
+</svg>
